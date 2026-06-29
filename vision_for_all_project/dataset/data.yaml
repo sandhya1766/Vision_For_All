@@ -1,0 +1,16 @@
+# YOLOv8 Dataset Configuration — Vision For All
+# Place images in dataset/images/train/ and dataset/images/val/
+# Place YOLO-format labels in dataset/labels/train/ and dataset/labels/val/
+
+path: dataset
+
+train: images/train
+val:   images/val
+
+nc: 1               # number of classes
+names:
+  0: braille_cell   # one class: a Braille cell
+
+# Dataset Sources (recommended):
+# 1. Roboflow: https://universe.roboflow.com/ (search "braille")
+# 2. Kaggle:   https://www.kaggle.com/search?q=braille+dataset

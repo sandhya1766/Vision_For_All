@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+
+# Model weights (large files — use Git LFS or share via HuggingFace)
+models/*.pt
+results/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dataset images (add to repo only if small)
+dataset/images/
+dataset/labels/

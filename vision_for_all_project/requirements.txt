@@ -1,0 +1,21 @@
+# Core CV & AI
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Streamlit UI
+streamlit>=1.30.0
+
+# Speech
+pyttsx3>=2.90
+gTTS>=2.3.2
+
+# Translation
+googletrans==4.0.0rc1
+
+# Gemini AI
+google-generativeai>=0.3.0
+
+# Utilities
+python-dotenv>=1.0.0
